@@ -26,7 +26,7 @@ body{
 	border-radius:5px;
 	padding:10px;
 }
-#right form button{
+.login{
 	background-color:#1877f2;
 	border-radius:5px;
 	padding:10px;
@@ -35,9 +35,7 @@ body{
 	  color: #1877f2;
   text-decoration: none;
 }
-  .signup{
+.signup{
 	  background-color:#42b72a;
-	  border-radius:5px;
-	padding:10px;
-	  width:300px;
+	 
   }
